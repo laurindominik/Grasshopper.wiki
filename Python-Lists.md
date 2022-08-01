@@ -16,3 +16,5 @@ Welcome to the Grasshopper wiki!
 `my_move = gh.Move(geometry, transform)`    
 `o_geometry = my_move[0]`  
 `o_transform = my_move [1]`  
+Right click geometry --> Type hint --> Geometry Base  
+Right click transform --> Type hint --> Vector3D
