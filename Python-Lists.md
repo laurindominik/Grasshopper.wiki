@@ -14,5 +14,5 @@ Welcome to the Grasshopper wiki!
 ### Move Geometry
 
 `my_move = gh.Move(geometry, transform)`    
-`o_geometry = my_move[0]  `
-`o_transform = my_move [1]`
+`o_geometry = my_move[0]`  
+`o_transform = my_move [1]`  
