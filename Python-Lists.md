@@ -7,3 +7,6 @@ Welcome to the Grasshopper wiki!
 ### Create List with Panel
 1. Type in items of list in Panel
 2. Right click on Panel --> Multiline Data
+
+## Geometry - Python
+`import ghpythonlib.components as gh`
