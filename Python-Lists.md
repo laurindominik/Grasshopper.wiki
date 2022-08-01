@@ -10,3 +10,8 @@ Welcome to the Grasshopper wiki!
 
 ## Geometry - Python
 `import ghpythonlib.components as gh`
+
+### Move Geometry
+`my_move = gh.Move(geometry, transform)`
+`o_geometry = my_move[0]`
+`o_transform = my_move [1]`
