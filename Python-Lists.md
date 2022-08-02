@@ -18,3 +18,14 @@ Welcome to the Grasshopper wiki!
 `o_transform = my_move [1]`  
 Right click geometry --> Type hint --> Geometry Base  
 Right click transform --> Type hint --> Vector3D
+
+## Math - Formulas
+import ghpythonlib.components as gh
+import math as ma
+
+vertices = gh.DeconstructMesh(mesh)[0]
+`for i in range(len(vertices)):`  
+    `x = gh.Deconstruct(vertices[i])[0]`  
+    `y = gh.Deconstruct(vertices[i])[1]`  
+    `z = a*(ma.pi*n*x)*ma.sin(ma.pi*m*x)*ma.sin(ma.pi*n*y)`  
+    `vertices[i] = gh.ConstructPoint(x, y, z)`  
