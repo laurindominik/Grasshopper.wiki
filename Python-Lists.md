@@ -20,10 +20,10 @@ Right click geometry --> Type hint --> Geometry Base
 Right click transform --> Type hint --> Vector3D
 
 ## Math - Formulas
-import ghpythonlib.components as gh
-import math as ma
+`import ghpythonlib.components as gh`  
+`import math as ma`  
 
-vertices = gh.DeconstructMesh(mesh)[0]
+`vertices = gh.DeconstructMesh(mesh)[0]`  
 `for i in range(len(vertices)):`  
     `x = gh.Deconstruct(vertices[i])[0]`  
     `y = gh.Deconstruct(vertices[i])[1]`  
