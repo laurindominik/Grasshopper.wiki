@@ -29,3 +29,5 @@ Right click transform --> Type hint --> Vector3D
     `y = gh.Deconstruct(vertices[i])[1]`  
     `z = a*(ma.pi*n*x)*ma.sin(ma.pi*m*x)*ma.sin(ma.pi*n*y)`  
     `vertices[i] = gh.ConstructPoint(x, y, z)`  
+`faces = gh.DeconstructMesh(mesh)[1]` #Get faces from mesh  
+`new_mesh = gh.ConstructMesh(vertices, faces)` #Generate new mesh  
